@@ -44,15 +44,15 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.1.0",
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.1",
-    "eslint": "10.10.0",
-    "markdownlint-cli2": "0.23.2",
-    "prettier": "3.9.8",
-    "publint": "0.3.24",
+    "@types/node": "26.6.11",
+    "eslint": "10.16.0",
+    "markdownlint-cli2": "0.24.2",
+    "prettier": "3.10.2",
+    "publint": "0.3.25",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.70.0",
-    "vitest": "4.1.11"
+    "typescript-eslint": "8.74.0",
+    "vitest": "4.1.12"
   }
 }
